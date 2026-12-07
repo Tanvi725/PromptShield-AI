@@ -1,0 +1,26 @@
+{
+  "name": "promptshield-ai",
+  "version": "1.0.0",
+  "description": "LLM Security Firewall, Data Redaction Layer, and Red-Team Benchmark Platform",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/security.test.js"
+  },
+  "keywords": [
+    "llm-security",
+    "prompt-injection",
+    "jailbreak-detection",
+    "data-redaction",
+    "gemini",
+    "red-team",
+    "hackathon"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
